@@ -1,0 +1,45 @@
+{
+  "$schema": "https://www.raycast.com/schemas/extension.json",
+  "name": "clean-ai-output",
+  "title": "Clean AI Output",
+  "description": "Strip trailing whitespace and other noise from AI terminal output (Claude Code, Codex, Gemini CLI) so paste lands clean in Slack, Notion, anywhere.",
+  "icon": "icon.png",
+  "author": "junhee",
+  "categories": ["Developer Tools", "Productivity"],
+  "license": "MIT",
+  "keywords": ["clipboard", "terminal", "ai", "claude", "codex", "gemini", "trim", "whitespace"],
+  "commands": [
+    {
+      "name": "clean-clipboard",
+      "title": "Clean Clipboard",
+      "subtitle": "AI Output",
+      "description": "Read the clipboard, strip trailing whitespace and ANSI noise, and write the cleaned text back.",
+      "mode": "no-view"
+    },
+    {
+      "name": "clean-and-paste",
+      "title": "Clean and Paste",
+      "subtitle": "AI Output",
+      "description": "Read the clipboard, strip noise, and paste the cleaned text into the active app.",
+      "mode": "no-view"
+    }
+  ],
+  "dependencies": {
+    "@raycast/api": "^1.84.4",
+    "@raycast/utils": "^1.17.0"
+  },
+  "devDependencies": {
+    "@raycast/eslint-config": "^1.0.11",
+    "@types/node": "^20.11.5",
+    "@types/react": "^18.2.48",
+    "eslint": "^8.56.0",
+    "prettier": "^3.2.4",
+    "typescript": "^5.3.3"
+  },
+  "scripts": {
+    "build": "ray build",
+    "dev": "ray develop",
+    "lint": "ray lint",
+    "fix-lint": "ray lint --fix"
+  }
+}
